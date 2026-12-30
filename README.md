@@ -63,8 +63,14 @@ See [model integration](docs/model-integration.md). Hosted medical models are no
 
 Only three ICD-10-GM category headings are represented, not billable full codes. No inference of severity, diagnosis, treatment or patient-specific interpretation. Prototype glossary, not a medical coding system.
 
-## Author and disclosure
+## About the Developer
 
-Satya Lannistark · [Portfolio](https://www.satyalannistark.de) · [GitHub](https://github.com/satya-lannistark).
+**Satya Lannistark — Medical AI Engineer**
 
-This is a new, AI-assisted independent portfolio implementation. The results describe only this repository's reproducible synthetic experiments, not previous or employer-owned research. See [license](LICENSE).
+Independent research and engineering project within the Healthcare Intelligence Lab, exploring grounded medical terminology explanation, German–English accessibility and explicit abstention for unsupported codes.
+
+Development incorporates AI-assisted engineering tools. The repository includes executable synthetic demonstrations, automated tests and documented verification. The local software verification suite was executed by Satya Lannistark.
+
+All experiments use synthetic data. No employer-owned research assets or confidential patient information are included.
+
+[Portfolio](https://www.satyalannistark.de) · [GitHub](https://github.com/satya-lannistark) · [MIT License](LICENSE)
