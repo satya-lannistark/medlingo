@@ -1,0 +1,9 @@
+{
+  "status": "category_explained",
+  "code": "E11",
+  "language": "de",
+  "version": "ICD-10-GM 2026",
+  "explanation": "Diese Kategorie bezeichnet Typ-2-Diabetes. Der vollständige Kode kann zusätzliche Angaben enthalten.",
+  "source": "https://klassifikationen.bfarm.de/icd-10-gm/kode-suche/htmlgm2026/block-e10-e14.htm",
+  "qualification": "Category explanation only; not a diagnosis."
+}
